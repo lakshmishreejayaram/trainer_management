@@ -1,0 +1,465 @@
+Project: Trainer Management Platform
+
+Act as a senior full-stack Python developer and software architect. Develop a complete, responsive, secure, and user-friendly Trainer Management Platform using the following technologies.
+
+1. Technology Stack
+
+Backend:
+
+Python
+Flask
+Flask-SQLAlchemy (ORM)
+Flask-Login (authentication)
+Flask-WTF (form validation and CSRF protection)
+
+Frontend:
+
+HTML5
+CSS3
+Bootstrap 5
+Vanilla JavaScript (only where required)
+
+Database:
+
+SQLite for development
+Structure the application so it can be migrated to MySQL or PostgreSQL.
+
+Important restrictions:
+
+Do NOT use React.
+Do NOT use Angular.
+Do NOT use Vue.js.
+Do NOT use Next.js.
+Do NOT use any frontend framework.
+Do NOT use Tailwind CSS.
+Do NOT use Node.js or npm.
+Use Flask with Jinja2 templates for rendering HTML pages.
+Use Bootstrap 5 for responsive layouts and components.
+Write custom CSS for additional styling.
+Use vanilla JavaScript only for basic interactions.
+2. Project Objective
+
+Build a centralized Trainer Management Platform that helps an organization manage trainers, training programs, batches, schedules, attendance, performance, and reports.
+
+The system should provide a centralized dashboard where administrators can monitor trainer activities and manage all trainer-related operations efficiently.
+
+3. User Roles and Authentication
+
+Implement role-based authentication with the following roles:
+
+Admin
+Full access to the application.
+Create, update, view, and delete trainer records.
+Manage training programs and batches.
+Assign trainers to batches.
+Manage schedules and attendance.
+View trainer performance.
+Generate reports.
+Manage user accounts.
+Trainer
+Login using assigned credentials.
+View personal profile.
+View assigned training programs.
+View assigned batches.
+View daily and weekly schedules.
+Mark or submit attendance.
+View assigned students.
+Submit training progress reports.
+View personal performance metrics.
+Manager
+View trainer information.
+Monitor training activities.
+View trainer performance.
+Track attendance and training progress.
+Generate operational reports.
+Cannot access restricted administrator settings.
+4. Main Modules
+Module 1: Dashboard
+
+Create a professional dashboard displaying:
+
+Total trainers.
+Active trainers.
+Inactive trainers.
+Total training programs.
+Total batches.
+Upcoming training sessions.
+Today's attendance.
+Trainer availability.
+
+Include:
+
+Summary cards.
+Recent activities.
+Upcoming schedules.
+Trainer statistics.
+Charts using Chart.js if needed.
+Module 2: Trainer Management
+
+Implement complete CRUD functionality.
+
+Trainer information should include:
+
+Trainer ID (auto-generated).
+Full name.
+Email address.
+Phone number.
+Gender.
+Profile picture.
+Qualification.
+Specialization.
+Technical skills.
+Years of experience.
+Joining date.
+Employment type.
+Availability status.
+Account status.
+Address.
+
+Features:
+
+Add trainer.
+View trainer details.
+Edit trainer information.
+Delete or deactivate trainers.
+Search trainers.
+Filter by specialization and status.
+Pagination.
+Module 3: Training Program Management
+
+Allow administrators to:
+
+Create training programs.
+Edit programs.
+Delete programs.
+View all programs.
+Assign trainers to programs.
+
+Program details:
+
+Program ID.
+Program name.
+Description.
+Technology or domain.
+Duration.
+Start date.
+End date.
+Assigned trainer.
+Program status.
+Module 4: Batch Management
+
+Implement batch management functionality.
+
+Batch details:
+
+Batch ID.
+Batch name.
+Training program.
+Assigned trainer.
+Number of students.
+Batch start date.
+Batch end date.
+Training mode (Online/Offline).
+Batch status.
+
+Features:
+
+Create batches.
+Assign trainers.
+Update batch information.
+View batch details.
+Track batch progress.
+Module 5: Trainer Assignment
+
+Create a dedicated trainer assignment module.
+
+Features:
+
+Assign trainers to training programs.
+Assign trainers to batches.
+Prevent conflicting assignments.
+Track trainer workload.
+Display current assignments.
+Allow administrators to reassign trainers.
+Module 6: Schedule Management
+
+Create a calendar-based training schedule management system.
+
+Features:
+
+Create training sessions.
+Assign trainers and batches.
+Set training date.
+Set start and end times.
+Set training location or meeting link.
+Update and cancel sessions.
+Display daily, weekly, and monthly schedules.
+Identify scheduling conflicts.
+Module 7: Attendance Management
+
+Implement trainer and training session attendance.
+
+Features:
+
+Mark attendance.
+Record attendance status:
+Present
+Absent
+Late
+Leave
+Store attendance date and time.
+View attendance history.
+Calculate attendance percentage.
+Generate attendance reports.
+Module 8: Student Management
+
+Manage students enrolled in training batches.
+
+Student information:
+
+Student ID.
+Full name.
+Email.
+Phone number.
+Assigned batch.
+Enrollment date.
+Course status.
+
+Features:
+
+Add students.
+Edit student information.
+View student details.
+Assign students to batches.
+Track student progress.
+Module 9: Trainer Performance Management
+
+Create a trainer performance monitoring module.
+
+Track:
+
+Number of training sessions conducted.
+Attendance percentage.
+Assigned batches.
+Training completion rate.
+Student feedback.
+Average trainer rating.
+Overall performance score.
+
+Allow managers and administrators to view performance reports.
+
+Module 10: Feedback and Evaluation
+
+Implement a feedback system.
+
+Features:
+
+Collect student feedback.
+Rate trainers.
+Add comments.
+Calculate average ratings.
+View trainer feedback history.
+Generate evaluation reports.
+Module 11: Reports and Analytics
+
+Generate reports for:
+
+Trainer details.
+Trainer availability.
+Trainer assignments.
+Training schedules.
+Attendance.
+Batch progress.
+Trainer performance.
+Student feedback.
+
+Include:
+
+Date filters.
+Search and filtering.
+Printable reports.
+CSV export.
+PDF export if feasible.
+Module 12: Notifications
+
+Implement basic notification functionality.
+
+Notify users about:
+
+New trainer assignments.
+Upcoming training sessions.
+Schedule changes.
+Attendance updates.
+Training completion.
+Important announcements.
+5. UI/UX Requirements
+
+Design a modern, professional admin dashboard.
+
+Use:
+
+Bootstrap 5.
+HTML5.
+CSS3.
+Bootstrap Icons.
+Custom CSS.
+
+Design requirements:
+
+Responsive sidebar navigation.
+Top navigation bar.
+Dashboard summary cards.
+Clean data tables.
+Search and filter sections.
+Bootstrap modals.
+Forms with validation.
+Attractive buttons.
+Consistent color scheme.
+Responsive design for desktop, tablet, and mobile.
+
+Suggested theme:
+
+Primary color: Navy blue.
+Secondary color: Light blue.
+Background: Light grey.
+Cards: White.
+Sidebar: Dark navy.
+Accent color: Teal.
+
+Create reusable Jinja2 templates:
+
+base.html
+sidebar.html
+navbar.html
+dashboard.html
+6. Database Design
+
+Create appropriate relational database tables:
+
+users
+trainers
+training_programs
+batches
+students
+trainer_assignments
+training_schedules
+attendance
+trainer_performance
+feedback
+notifications
+
+Define:
+
+Primary keys.
+Foreign keys.
+Relationships.
+Unique constraints.
+Required fields.
+Appropriate indexes.
+
+Use SQLAlchemy models and relationships.
+
+7. Security Requirements
+
+Implement:
+
+Secure password hashing.
+Role-based access control.
+Login and logout.
+Session management.
+CSRF protection.
+Input validation.
+Server-side form validation.
+Protection against SQL injection through ORM usage.
+Secure file uploads.
+Proper error handling.
+8. Suggested Project Structure
+
+Create a well-organized Flask project using this structure:
+
+trainer_management/ │ ├── app.py ├── config.py ├── models.py ├── requirements.txt │ ├── routes/ │ ├── auth.py │ ├── dashboard.py │ ├── trainers.py │ ├── programs.py │ ├── batches.py │ ├── students.py │ ├── schedules.py │ ├── attendance.py │ ├── assignments.py │ ├── performance.py │ └── reports.py │ ├── templates/ │ ├── base.html │ ├── login.html │ ├── dashboard.html │ ├── trainers/ │ ├── programs/ │ ├── batches/ │ ├── students/ │ ├── schedules/ │ ├── attendance/ │ ├── assignments/ │ ├── performance/ │ └── reports/ │ ├── static/ │ ├── css/ │ │ └── style.css │ ├── js/ │ │ └── script.js │ ├── images/ │ └── uploads/ │ ├── instance/ │ └── trainer_management.db │ └── README.md
+
+You may improve the structure using Flask Blueprints.
+
+9. Functional Requirements
+
+Ensure that:
+
+All buttons perform their intended actions.
+All forms save data into the database.
+All CRUD operations work correctly.
+Search and filters work.
+Navigation links work.
+User roles have appropriate permissions.
+Dashboard statistics are dynamically calculated.
+Data is retrieved from the database.
+Forms display meaningful validation messages.
+Empty states are handled properly.
+The application does not rely on hardcoded dashboard statistics.
+10. Development Instructions
+
+Develop the application step by step.
+
+Phase 1: Project setup and Flask configuration.
+
+Phase 2: Database models and relationships.
+
+Phase 3: Authentication and role-based authorization.
+
+Phase 4: Dashboard and common UI components.
+
+Phase 5: Trainer management.
+
+Phase 6: Training program and batch management.
+
+Phase 7: Trainer assignment.
+
+Phase 8: Schedule management.
+
+Phase 9: Attendance and student management.
+
+Phase 10: Performance and feedback.
+
+Phase 11: Reports and notifications.
+
+Phase 12: Testing, validation, and documentation.
+
+For each phase:
+
+Explain the purpose.
+Provide the complete code.
+Mention the exact file name.
+Explain where to place the code.
+Provide installation and execution instructions.
+Test the functionality before moving to the next phase.
+11. Final Deliverables
+
+Provide:
+
+Complete Flask source code.
+All HTML templates.
+Custom CSS files.
+Vanilla JavaScript files.
+SQLAlchemy database models.
+Database initialization script.
+Sample data for testing.
+requirements.txt.
+README.md.
+Installation instructions.
+Application execution instructions.
+Default admin login credentials for local development.
+12. Important Final Instructions
+
+Build this as a real, functional, database-driven web application rather than a static UI prototype.
+
+Do not skip backend functionality.
+
+Do not provide incomplete code or placeholder functions.
+
+Do not use frontend frameworks.
+
+Use Python Flask for all backend functionality and HTML, CSS, Bootstrap 5, and vanilla JavaScript for the frontend.
+
+Start by creating the project structure, configuring Flask, defining database models, and implementing authentication.
+
+Then develop each module one by one, ensuring that all modules are integrated properly.
